@@ -1,0 +1,10 @@
+{
+  "dataVersion" : 202612032001,
+  "files" : {
+    "federal.json" : "3e3284409fb9f20a3823b36713f4f5b211b031f92022a3525c1fb21f5dcaee1d",
+    "jurisdictions.json" : "6ee01d65186d759ae5b2215c522fd5307f9c6af875caa41badbf7b8a629a12d1",
+    "permits.json" : "9239e43ec447e9df5a10d94524bbdd385e1592817b4faf4b7736bdfa031147ed"
+  },
+  "publishedOn" : "2026-12-03",
+  "schemaVersion" : 2
+}

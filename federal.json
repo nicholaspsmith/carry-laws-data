@@ -1,0 +1,91 @@
+{
+ "verifiedOn": "2026-11-29",
+ "statutes": [
+  {
+   "title": "Persons prohibited from possessing firearms",
+   "citation": "18 U.S.C. § 922(g)",
+   "summary": "Federal law bars possession of firearms or ammunition by felons, fugitives, unlawful drug users or addicts, persons adjudicated mentally defective or committed, certain noncitizens, those dishonorably discharged, former citizens who renounced citizenship, persons subject to qualifying domestic-violence protective orders, and those convicted of misdemeanor crimes of domestic violence. Section 922(d) bars selling or giving firearms to those persons.",
+   "sourceURL": "https://www.law.cornell.edu/uscode/text/18/922"
+  },
+  {
+   "title": "Gun-Free School Zones Act",
+   "citation": "18 U.S.C. § 922(q)",
+   "summary": "It is a federal offense to knowingly possess a firearm that has moved in or affects interstate commerce in a school zone, with exceptions including licensed carry as provided in the statute, unloaded and locked firearms, and private property not part of school grounds.",
+   "sourceURL": "https://www.law.cornell.edu/uscode/text/18/922"
+  },
+  {
+   "title": "Interstate transportation of firearms (FOPA safe passage)",
+   "citation": "18 U.S.C. § 926A",
+   "summary": "A person not otherwise prohibited may transport a firearm for any lawful purpose from any place where he or she may lawfully possess it to any other such place, notwithstanding state or local law, if the firearm is unloaded and neither it nor any ammunition is readily accessible from the passenger compartment; in a vehicle without a separate trunk or compartment, they must be in a locked container other than the glove compartment or console.",
+   "sourceURL": "https://www.law.cornell.edu/uscode/text/18/926A"
+  },
+  {
+   "title": "Possession of firearms and dangerous weapons in federal facilities",
+   "citation": "18 U.S.C. § 930",
+   "summary": "Knowingly possessing a firearm or other dangerous weapon in a federal facility (a building where federal employees regularly work) is a federal crime, with higher penalties if intended for use in another crime or if in a federal court facility; exceptions apply for authorized law enforcement, military personnel and certain lawful purposes.",
+   "sourceURL": "https://www.law.cornell.edu/uscode/text/18/930"
+  },
+  {
+   "title": "Firearms in National Park System units",
+   "citation": "54 U.S.C. § 104906",
+   "summary": "The Secretary of the Interior may not enforce a regulation prohibiting a person who is not otherwise prohibited by law from possessing a firearm in a National Park System unit if the possession complies with the law of the state in which the unit is located.",
+   "sourceURL": "https://www.law.cornell.edu/uscode/text/54/104906"
+  },
+  {
+   "title": "Weapons on postal property",
+   "citation": "39 C.F.R. § 232.1(l)",
+   "summary": "Postal Service regulations prohibit carrying firearms, other dangerous weapons, or explosives, openly or concealed, on postal property, and storing them there, except for official purposes.",
+   "sourceURL": "https://www.law.cornell.edu/cfr/text/39/232.1"
+  }
+ ],
+ "cases": [
+  {
+   "name": "District of Columbia v. Heller",
+   "citation": "554 U.S. 570 (2008)",
+   "court": "Supreme Court of the United States",
+   "year": 2008,
+   "holding": "The Second Amendment protects an individual right to possess a firearm unconnected with militia service, including for self-defense in the home, so the District's handgun ban and trigger-lock requirement were unconstitutional.",
+   "sourceURL": "https://www.law.cornell.edu/supremecourt/text/07-290"
+  },
+  {
+   "name": "McDonald v. City of Chicago",
+   "citation": "561 U.S. 742 (2010)",
+   "court": "Supreme Court of the United States",
+   "year": 2010,
+   "holding": "The Fourteenth Amendment makes the Second Amendment right recognized in Heller applicable to the states.",
+   "sourceURL": "https://www.law.cornell.edu/supremecourt/text/08-1521"
+  },
+  {
+   "name": "New York State Rifle & Pistol Association, Inc. v. Bruen",
+   "citation": "597 U.S. 1 (2022)",
+   "court": "Supreme Court of the United States",
+   "year": 2022,
+   "holding": "New York's requirement that applicants show proper cause to obtain an unrestricted license to carry a handgun in public violated the Second and Fourteenth Amendments, and modern firearm regulations must be consistent with the nation's historical tradition of firearm regulation.",
+   "sourceURL": "https://www.law.cornell.edu/supremecourt/text/20-843"
+  },
+  {
+   "name": "United States v. Rahimi",
+   "citation": "602 U.S. 680 (2024)",
+   "court": "Supreme Court of the United States",
+   "year": 2024,
+   "holding": "A person found by a court to pose a credible threat to another's physical safety may be temporarily disarmed consistent with the Second Amendment, so 18 U.S.C. § 922(g)(8) is constitutional as applied to Rahimi.",
+   "sourceURL": "https://www.law.cornell.edu/supremecourt/text/22-915"
+  },
+  {
+   "name": "United States v. Hemani",
+   "citation": "No. 24-1234, 608 U.S. ___ (U.S. June 18, 2026)",
+   "court": "Supreme Court of the United States",
+   "year": 2026,
+   "holding": "The Court affirmed the Fifth Circuit, holding that prosecuting the defendant under 18 U.S.C. § 922(g)(3)'s unlawful-user provision, based on his regular marijuana use, was inconsistent with the Second Amendment because the government's historical analogy (habitual-drunkard laws) was not relevantly similar to a rule that disarms any unlawful drug user without a showing of incapacity or danger.",
+   "sourceURL": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf"
+  },
+  {
+   "name": "Wolford v. Lopez",
+   "citation": "No. 24-1046 (U.S. June 25, 2026)",
+   "court": "Supreme Court of the United States",
+   "year": 2026,
+   "holding": "Hawaii's law prohibiting licensed concealed-carry permit holders from carrying handguns on private property open to the public without the owner's express authorization violates the Second and Fourteenth Amendments.",
+   "sourceURL": "https://www.supremecourt.gov/opinions/25pdf/24-1046_nmio.pdf"
+  }
+ ]
+}
