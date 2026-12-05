@@ -1,0 +1,935 @@
+{
+ "schemaVersion": 3,
+ "permits": [
+  {
+   "id": "AK-ACHP",
+   "issuer": "AK",
+   "name": "Alaska Concealed Handgun Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://dps.alaska.gov/statewide/concealed-handgun-permits/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "AL-CCP",
+   "issuer": "AL",
+   "name": "Concealed Carry Pistol Permit (sheriff-issued)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 19,
+   "sourceURL": "https://codes.findlaw.com/al/title-13a-criminal-code/al-code-sect-13a-11-75/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "AL-CCP-MIL",
+   "issuer": "AL",
+   "name": "Concealed Carry Pistol Permit (service member or veteran, age 18)",
+   "residency": "resident",
+   "tier": "Age 18 service member/veteran",
+   "minAge": 18,
+   "sourceURL": "https://codes.findlaw.com/al/title-13a-criminal-code/al-code-sect-13a-11-75/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "AR-CHCL",
+   "issuer": "AR",
+   "name": "Concealed Handgun Carry License",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://codes.findlaw.com/ar/title-5-criminal-offenses/ar-code-sect-5-73-309/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "AR-CHCL-MIL",
+   "issuer": "AR",
+   "name": "Concealed Handgun Carry License (age 18 service member or veteran)",
+   "residency": "resident",
+   "tier": "Age 18 service member/veteran",
+   "minAge": 18,
+   "sourceURL": "https://codes.findlaw.com/ar/title-5-criminal-offenses/ar-code-sect-5-73-309/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "AR-ENHANCED",
+   "issuer": "AR",
+   "name": "Enhanced Concealed Handgun Carry License",
+   "residency": "resident",
+   "tier": "Enhanced",
+   "minAge": 21,
+   "sourceURL": "https://media.ark.org/dps/How-to-Obtain-Enhanced-CHCL_01-01-2025.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "AZ-CWP",
+   "issuer": "AZ",
+   "name": "Concealed Weapons Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 19,
+   "sourceURL": "https://www.azleg.gov/ars/13/03112.htm",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "AZ-CWP-NR",
+   "issuer": "AZ",
+   "name": "Concealed Weapons Permit (non-resident)",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 19,
+   "sourceURL": "https://www.azleg.gov/ars/13/03112.htm",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "CA-CCW",
+   "issuer": "CA",
+   "name": "License to Carry a Concealed Weapon (resident)",
+   "residency": "resident",
+   "tier": "Standard",
+   "minAge": 21,
+   "sourceURL": "https://california.public.law/codes/ca_penal_code_section_26150",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "CA-CCW-NR",
+   "issuer": "CA",
+   "name": "License to Carry a Concealed Weapon (non-resident)",
+   "residency": "nonresident",
+   "tier": "Standard",
+   "minAge": 21,
+   "sourceURL": "https://california.public.law/codes/ca_penal_code_section_26150",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "CO-CHP",
+   "issuer": "CO",
+   "name": "Permit to Carry a Concealed Handgun",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://colorado.public.law/statutes/crs_18-12-203",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "CT-PERMIT",
+   "issuer": "CT",
+   "name": "State Permit to Carry Pistols and Revolvers",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://cga.ct.gov/current/pub/chap_529.htm",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "CT-PERMIT-NR",
+   "issuer": "CT",
+   "name": "Nonresident State Permit to Carry Pistols and Revolvers",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://cga.ct.gov/current/pub/chap_529.htm",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "DC-CCL",
+   "issuer": "DC",
+   "name": "Concealed Carry License (CCL)",
+   "residency": "any",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://mpdc.dc.gov/page/eligibility-requirements-concealed-carry-license",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "DE-CCDW",
+   "issuer": "DE",
+   "name": "License to Carry Concealed Deadly Weapons",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://delcode.delaware.gov/title11/c005/sc07/index.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "DE-TEMP-NR",
+   "issuer": "DE",
+   "name": "Temporary License to Carry Concealed Deadly Weapon (non-resident, 30 days)",
+   "residency": "nonresident",
+   "tier": "Temporary",
+   "minAge": 21,
+   "sourceURL": "https://delcode.delaware.gov/title11/c005/sc07/index.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "FL-CWFL",
+   "issuer": "FL",
+   "name": "Concealed Weapon or Firearm License",
+   "residency": "any",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0790/Sections/0790.06.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "GA-GWL",
+   "issuer": "GA",
+   "name": "Georgia Weapons Carry License (GWL)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://georgia.gov/apply-firearms-license",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "GA-GWL-MIL",
+   "issuer": "GA",
+   "name": "Georgia Weapons Carry License (GWL), military applicant ages 18-20",
+   "residency": "resident",
+   "tier": "Military 18-20",
+   "minAge": 18,
+   "sourceURL": "https://georgia.gov/apply-firearms-license",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "GU-CFL",
+   "issuer": "GU",
+   "name": "Concealed Firearms License (shall-issue)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://statecodesfiles.justia.com/guam/2022/title-10/division-3/chapter-60/chapter-60.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "HI-CONCEALED",
+   "issuer": "HI",
+   "name": "License to Carry a Pistol or Revolver (concealed)",
+   "residency": "resident",
+   "tier": "Concealed",
+   "minAge": 21,
+   "sourceURL": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0009.htm",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "IA-NPP",
+   "issuer": "IA",
+   "name": "Nonprofessional Permit to Carry Weapons",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://www.legis.iowa.gov/docs/code/724.8.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ID-STANDARD",
+   "issuer": "ID",
+   "name": "License to Carry Concealed Weapons (Standard)",
+   "residency": "resident",
+   "tier": "Standard",
+   "minAge": 21,
+   "sourceURL": "https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH33/SECT18-3302/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ID-STANDARD-NR",
+   "issuer": "ID",
+   "name": "License to Carry Concealed Weapons (Standard, non-resident)",
+   "residency": "nonresident",
+   "tier": "Standard",
+   "minAge": 21,
+   "sourceURL": "https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH33/SECT18-3302/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ID-ENHANCED",
+   "issuer": "ID",
+   "name": "Enhanced License to Carry Concealed Weapons",
+   "residency": "resident",
+   "tier": "Enhanced",
+   "minAge": 21,
+   "sourceURL": "https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH33/SECT18-3302K/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ID-ENHANCED-NR",
+   "issuer": "ID",
+   "name": "Enhanced License to Carry Concealed Weapons (non-resident)",
+   "residency": "nonresident",
+   "tier": "Enhanced",
+   "minAge": 21,
+   "sourceURL": "https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH33/SECT18-3302K/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ID-RESTRICTED",
+   "issuer": "ID",
+   "name": "License to Carry Concealed Weapons (Restricted, ages 18-20)",
+   "residency": "resident",
+   "tier": "Restricted",
+   "minAge": 18,
+   "sourceURL": "https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH33/SECT18-3302/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ID-RESTRICTED-NR",
+   "issuer": "ID",
+   "name": "License to Carry Concealed Weapons (Restricted, non-resident, ages 18-20)",
+   "residency": "nonresident",
+   "tier": "Restricted",
+   "minAge": 18,
+   "sourceURL": "https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH33/SECT18-3302/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "IL-CCL",
+   "issuer": "IL",
+   "name": "Concealed Carry License (CCL)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://isp.illinois.gov/Foid/CCL",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "IL-CCL-NR",
+   "issuer": "IL",
+   "name": "Non-Resident Concealed Carry License",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://isp.illinois.gov/Foid/CCL",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "IN-LTCH",
+   "issuer": "IN",
+   "name": "License to Carry a Handgun (lifetime or 5-year)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://codes.findlaw.com/in/title-35-criminal-law-and-procedure/in-code-sect-35-47-2-3/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "IN-LTCH-NR",
+   "issuer": "IN",
+   "name": "License to Carry a Handgun (non-resident with Indiana business or employment)",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://codes.findlaw.com/in/title-35-criminal-law-and-procedure/in-code-sect-35-47-2-3/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "KS-CCH-STD",
+   "issuer": "KS",
+   "name": "Concealed Carry Handgun License (standard)",
+   "residency": "resident",
+   "tier": "Standard",
+   "minAge": 21,
+   "sourceURL": "https://ksrevisor.gov/statutes/chapters/ch75/075_007c_0004.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "KS-CCH-PROV",
+   "issuer": "KS",
+   "name": "Concealed Carry Handgun License (provisional)",
+   "residency": "resident",
+   "tier": "Provisional",
+   "minAge": 18,
+   "sourceURL": "https://ksrevisor.gov/statutes/chapters/ch75/075_007c_0004.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "KY-CCDW",
+   "issuer": "KY",
+   "name": "License to Carry Concealed Deadly Weapon (CCDW)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56567",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "LA-CHP",
+   "issuer": "LA",
+   "name": "Concealed Handgun Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://legis.la.gov/legis/Law.aspx?d=169362",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MA-LTC",
+   "issuer": "MA",
+   "name": "License to Carry Firearms",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MA-LTC-TEMP",
+   "issuer": "MA",
+   "name": "Temporary License to Carry Firearms (nonresident)",
+   "residency": "nonresident",
+   "tier": "Temporary",
+   "minAge": 21,
+   "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131F",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MD-WCP",
+   "issuer": "MD",
+   "name": "Wear and Carry Handgun Permit",
+   "residency": "any",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gps&section=5-306&enactments=false",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ME-CHP",
+   "issuer": "ME",
+   "name": "Concealed Handgun Permit",
+   "residency": "any",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://legislature.maine.gov/statutes/25/title25sec2003.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MI-CPL",
+   "issuer": "MI",
+   "name": "Concealed Pistol License (CPL)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-28-425b",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MN-PTC",
+   "issuer": "MN",
+   "name": "Permit to Carry a Pistol",
+   "residency": "any",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://dps.mn.gov/divisions/bca/public-services/firearms-information/permit-carry-faq",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MO-CCP",
+   "issuer": "MO",
+   "name": "Concealed Carry Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 19,
+   "sourceURL": "https://revisor.mo.gov/main/OneSection.aspx?section=571.101&bid=-1",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MO-CCP-PROV",
+   "issuer": "MO",
+   "name": "Provisional Concealed Carry Permit (issued when background check is pending)",
+   "residency": "resident",
+   "tier": "Provisional",
+   "minAge": 19,
+   "sourceURL": "https://revisor.mo.gov/main/OneSection.aspx?section=571.101&bid=-1",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MS-CHCL",
+   "issuer": "MS",
+   "name": "Concealed Handgun Carry License",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://codes.findlaw.com/ms/title-45-public-safety-and-good-order/ms-code-sect-45-9-101/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MS-CHCL-U21",
+   "issuer": "MS",
+   "name": "Concealed Handgun Carry License (age 18-20 military or veteran)",
+   "residency": "resident",
+   "tier": "Under 21 (military/veteran)",
+   "minAge": 18,
+   "sourceURL": "https://codes.findlaw.com/ms/title-45-public-safety-and-good-order/ms-code-sect-45-9-101/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MS-ENHANCED",
+   "issuer": "MS",
+   "name": "Concealed Handgun Carry License with Enhanced Carry endorsement",
+   "residency": "resident",
+   "tier": "Enhanced",
+   "minAge": 21,
+   "sourceURL": "https://www.driverservicebureau.dps.ms.gov/node/314",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MT-CWP",
+   "issuer": "MT",
+   "name": "Permit to Carry a Concealed Weapon",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://archive.legmt.gov/bills/mca/title_0450/chapter_0080/part_0030/section_0210/0450-0080-0030-0210.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MT-ENHANCED",
+   "issuer": "MT",
+   "name": "Enhanced Permit to Carry a Concealed Weapon",
+   "residency": "resident",
+   "tier": "Enhanced",
+   "minAge": 21,
+   "sourceURL": "https://archive.legmt.gov/bills/mca/title_0450/chapter_0080/part_0030/section_0120/0450-0080-0030-0120.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "MT-ENHANCED-RESTRICTED",
+   "issuer": "MT",
+   "name": "Temporary Restricted Enhanced Permit to Carry a Concealed Weapon (ages 18-20)",
+   "residency": "resident",
+   "tier": "Restricted Enhanced",
+   "minAge": 18,
+   "sourceURL": "https://archive.legmt.gov/bills/mca/title_0450/chapter_0080/part_0030/section_0120/0450-0080-0030-0120.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "NC-CHP",
+   "issuer": "NC",
+   "name": "Concealed Handgun Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_14/GS_14-415.12.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ND-CLASS1",
+   "issuer": "ND",
+   "name": "Concealed Weapon License, Class 1",
+   "residency": "resident",
+   "tier": "Class 1",
+   "minAge": 21,
+   "sourceURL": "https://ndlegis.gov/api/cencode/t62-1c04.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ND-CLASS2",
+   "issuer": "ND",
+   "name": "Concealed Weapon License, Class 2",
+   "residency": "resident",
+   "tier": "Class 2",
+   "minAge": 18,
+   "sourceURL": "https://ndlegis.gov/api/cencode/t62-1c04.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ND-CLASS1-NR",
+   "issuer": "ND",
+   "name": "Concealed Weapon License, Class 1 (non-resident)",
+   "residency": "nonresident",
+   "tier": "Class 1",
+   "minAge": 21,
+   "sourceURL": "https://ndlegis.gov/api/cencode/t62-1c04.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "ND-CLASS2-NR",
+   "issuer": "ND",
+   "name": "Concealed Weapon License, Class 2 (non-resident)",
+   "residency": "nonresident",
+   "tier": "Class 2",
+   "minAge": 18,
+   "sourceURL": "https://ndlegis.gov/api/cencode/t62-1c04.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "NE-CHP",
+   "issuer": "NE",
+   "name": "Concealed Handgun Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://nebraskalegislature.gov/laws/statutes.php?statute=69-2433",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "NH-LTC",
+   "issuer": "NH",
+   "name": "License to Carry a Loaded Pistol or Revolver",
+   "residency": "any",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://gc.nh.gov/rsa/html/XII/159/159-6.htm",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "NJ-PTC",
+   "issuer": "NJ",
+   "name": "Permit to Carry a Handgun",
+   "residency": "any",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://pub.njleg.gov/bills/2022/PL22/131_.HTM",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "NM-CHL",
+   "issuer": "NM",
+   "name": "Concealed Handgun License",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.dps.nm.gov/wp-content/uploads/2025/11/Concealed-Handgun-Carry-Act-Booklet-update_3NOV25-1.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "NV-CCW",
+   "issuer": "NV",
+   "name": "Permit to Carry a Concealed Firearm",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://nevada.public.law/statutes/nrs_202.3657",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "NV-CCW-NR",
+   "issuer": "NV",
+   "name": "Permit to Carry a Concealed Firearm (non-resident)",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://nevada.public.law/statutes/nrs_202.3657",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "NY-CCL",
+   "issuer": "NY",
+   "name": "Concealed Carry License (Pistol or Revolver)",
+   "residency": "any",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.nysenate.gov/legislation/laws/PEN/400.00",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "OH-CHL",
+   "issuer": "OH",
+   "name": "Concealed Handgun License",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://codes.ohio.gov/ohio-revised-code/section-2923.125",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "OH-CHL-NR",
+   "issuer": "OH",
+   "name": "Concealed Handgun License (non-resident employed in Ohio)",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://codes.ohio.gov/ohio-revised-code/section-2923.125",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "OK-SDA",
+   "issuer": "OK",
+   "name": "Self-Defense Act Handgun License",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://oklahoma.gov/content/dam/ok/en/osbi/documents/self-defense-act-documents/law-books/OKLAHOMA%20SELF-DEFENSE%20ACT.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "OK-SDA-MIL",
+   "issuer": "OK",
+   "name": "Self-Defense Act Handgun License (age 18-20 military/veteran)",
+   "residency": "resident",
+   "tier": "Age 18-20 military/veteran",
+   "minAge": 18,
+   "sourceURL": "https://oklahoma.gov/content/dam/ok/en/osbi/documents/self-defense-act-documents/law-books/OKLAHOMA%20SELF-DEFENSE%20ACT.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "OR-CHL",
+   "issuer": "OR",
+   "name": "Concealed Handgun License",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.oregonlegislature.gov/bills_laws/ors/ors166.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "OR-CHL-NR",
+   "issuer": "OR",
+   "name": "Concealed Handgun License (non-resident, sheriff waiver)",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.oregonlegislature.gov/bills_laws/ors/ors166.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "PA-LTCF",
+   "issuer": "PA",
+   "name": "License to Carry Firearms",
+   "residency": "any",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=18&div=0&chpt=61&sctn=9&subsctn=0",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "PR-LICENSE",
+   "issuer": "PR",
+   "name": "Licencia de Armas (weapons license)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://senado.pr.gov/document_vault/medidas_legislativas/ps1258-26.pdf",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "RI-LTC",
+   "issuer": "RI",
+   "name": "Local License or Permit to Carry a Concealed Pistol or Revolver",
+   "residency": "any",
+   "tier": "Local",
+   "minAge": 21,
+   "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47/11-47-11.htm",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "RI-AG",
+   "issuer": "RI",
+   "name": "Attorney General License or Permit to Carry a Pistol or Revolver",
+   "residency": "any",
+   "tier": "Attorney General",
+   "minAge": 21,
+   "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47/11-47-18.htm",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "SC-CWP",
+   "issuer": "SC",
+   "name": "Concealed Weapons Permit (CWP)",
+   "residency": "any",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://www.scstatehouse.gov/code/t23c031.php",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "SD-REGULAR",
+   "issuer": "SD",
+   "name": "Permit to Carry a Concealed Pistol (Regular)",
+   "residency": "resident",
+   "tier": "Regular",
+   "minAge": 18,
+   "sourceURL": "https://sdsos.gov/general-services/concealed-pistol-permits/cc-permit-types.aspx",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "SD-GOLD",
+   "issuer": "SD",
+   "name": "Permit to Carry a Concealed Pistol (Gold Card)",
+   "residency": "resident",
+   "tier": "Gold Card",
+   "minAge": 18,
+   "sourceURL": "https://sdsos.gov/general-services/concealed-pistol-permits/cc-permit-types.aspx",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "SD-ENHANCED",
+   "issuer": "SD",
+   "name": "Permit to Carry a Concealed Pistol (Enhanced)",
+   "residency": "resident",
+   "tier": "Enhanced",
+   "minAge": 21,
+   "sourceURL": "https://sdsos.gov/general-services/concealed-pistol-permits/cc-permit-types.aspx",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "SD-ENHANCED-RESTRICTED",
+   "issuer": "SD",
+   "name": "Permit to Carry a Concealed Pistol (Restricted Enhanced, ages 18-20)",
+   "residency": "resident",
+   "tier": "Restricted Enhanced",
+   "minAge": 18,
+   "sourceURL": "https://sdsos.gov/general-services/concealed-pistol-permits/cc-permit-types.aspx",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "TN-HCP",
+   "issuer": "TN",
+   "name": "Handgun Carry Permit",
+   "residency": "resident",
+   "tier": "Regular",
+   "minAge": 18,
+   "sourceURL": "https://codes.findlaw.com/tn/title-39-criminal-offenses/tn-code-sect-39-17-1351/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "TN-ENHANCED",
+   "issuer": "TN",
+   "name": "Enhanced Handgun Carry Permit",
+   "residency": "resident",
+   "tier": "Enhanced",
+   "minAge": 18,
+   "sourceURL": "https://codes.findlaw.com/tn/title-39-criminal-offenses/tn-code-sect-39-17-1351/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "TX-LTC",
+   "issuer": "TX",
+   "name": "License to Carry a Handgun (LTC)",
+   "residency": "any",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://www.dps.texas.gov/section/handgun-licensing/faq/eligibility-questions",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "UT-CFP",
+   "issuer": "UT",
+   "name": "Concealed Firearm Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://le.utah.gov/xcode/Title53/Chapter5A/C53-5a-S303_2025050720250507.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "UT-CFP-NR",
+   "issuer": "UT",
+   "name": "Concealed Firearm Permit (non-resident)",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://le.utah.gov/xcode/Title53/Chapter5A/C53-5a-S303_2025050720250507.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "UT-PROVISIONAL",
+   "issuer": "UT",
+   "name": "Provisional Concealed Firearm Permit (ages 18-20)",
+   "residency": "resident",
+   "tier": "Provisional",
+   "minAge": 18,
+   "sourceURL": "https://le.utah.gov/xcode/Title53/Chapter5A/C53-5a-S304_2025050720250507.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "UT-PROVISIONAL-NR",
+   "issuer": "UT",
+   "name": "Provisional Concealed Firearm Permit (non-resident, ages 18-20)",
+   "residency": "nonresident",
+   "tier": "Provisional",
+   "minAge": 18,
+   "sourceURL": "https://le.utah.gov/xcode/Title53/Chapter5A/C53-5a-S304_2025050720250507.html",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "VA-CHP",
+   "issuer": "VA",
+   "name": "Concealed Handgun Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.02/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "VA-CHP-NR",
+   "issuer": "VA",
+   "name": "Nonresident Concealed Handgun Permit",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.06/",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "VI-LICENSE",
+   "issuer": "VI",
+   "name": "License to Carry a Firearm (concealed)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://www.justice.gov/crt/media/1420996/dl",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "WA-CPL",
+   "issuer": "WA",
+   "name": "Concealed Pistol License",
+   "residency": "any",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.070",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "WI-CCL",
+   "issuer": "WI",
+   "name": "Concealed Carry License",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://docs.legis.wisconsin.gov/statutes/statutes/175/60",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "WV-CHL",
+   "issuer": "WV",
+   "name": "Concealed Handgun License (CHL)",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://ago.wv.gov/media/37731/download?inline=",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "WV-CHL-NR",
+   "issuer": "WV",
+   "name": "Concealed Handgun License (CHL), nonresident",
+   "residency": "nonresident",
+   "tier": null,
+   "minAge": 21,
+   "sourceURL": "https://ago.wv.gov/media/37731/download?inline=",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "WV-PCHL",
+   "issuer": "WV",
+   "name": "Provisional Concealed Handgun License (ages 18-20)",
+   "residency": "resident",
+   "tier": "Provisional",
+   "minAge": 18,
+   "sourceURL": "https://ago.wv.gov/media/37731/download?inline=",
+   "verifiedOn": "2026-12-01"
+  },
+  {
+   "id": "WY-CFP",
+   "issuer": "WY",
+   "name": "Concealed Firearm Permit",
+   "residency": "resident",
+   "tier": null,
+   "minAge": 18,
+   "sourceURL": "https://wyomingdci.wyo.gov/criminal-justice-information-services-cjis/concealed-firearm-permits/cfp-faq",
+   "verifiedOn": "2026-12-01"
+  }
+ ]
+}

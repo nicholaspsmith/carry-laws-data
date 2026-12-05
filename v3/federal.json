@@ -1,0 +1,115 @@
+{
+ "verifiedOn": "2026-12-03",
+ "statutes": [
+  {
+   "title": "Persons prohibited from possessing firearms",
+   "quote": {
+    "text": "(g) It shall be unlawful for any person— (1) who has been convicted in any court of, a crime punishable by imprisonment for a term exceeding one year; (2) who is a fugitive from justice;",
+    "citation": "18 U.S.C. § 922(g)(1)-(2)",
+    "sourceURL": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap44-sec922.htm"
+   }
+  },
+  {
+   "title": "Gun-Free School Zones Act",
+   "quote": {
+    "text": "(2)(A) It shall be unlawful for any individual knowingly to possess a firearm that has moved in or that otherwise affects interstate or foreign commerce at a place that the individual knows, or has reasonable cause to believe, is a school zone.",
+    "citation": "18 U.S.C. § 922(q)(2)(A)",
+    "sourceURL": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap44-sec922.htm"
+   }
+  },
+  {
+   "title": "Interstate transportation of firearms (FOPA safe passage)",
+   "quote": {
+    "text": "Notwithstanding any other provision of any law or any rule or regulation of a State or any political subdivision thereof, any person who is not otherwise prohibited by this chapter from transporting, shipping, or receiving a firearm shall be entitled to transport a firearm for any lawful purpose from any place where he may lawfully possess and carry such firearm to any other place where he may lawfully possess and carry such firearm if, during such transportation the firearm is unloaded, and neither the firearm nor any ammunition being transported is readily accessible or is directly accessible from the passenger compartment of such transporting vehicle:",
+    "citation": "18 U.S.C. § 926A",
+    "sourceURL": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap44-sec926A.htm"
+   }
+  },
+  {
+   "title": "Firearms in federal facilities",
+   "quote": {
+    "text": "(a) Except as provided in subsection (d), whoever knowingly possesses or causes to be present a firearm or other dangerous weapon in a Federal facility (other than a Federal court facility), or attempts to do so, shall be fined under this title or imprisoned not more than 1 year, or both.",
+    "citation": "18 U.S.C. § 930(a)",
+    "sourceURL": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap44-sec930.htm"
+   }
+  },
+  {
+   "title": "Firearms in National Park System units",
+   "quote": {
+    "text": "(b) Protection of Right of Individuals To Bear Arms in System Units .—The Secretary shall not promulgate or enforce any regulation that prohibits an individual from possessing a firearm, including an assembled or functional firearm, in any System unit if— (1) the individual is not otherwise prohibited by law from possessing the firearm; and (2) the possession of the firearm is in compliance with the law of the State in which the System unit is located.",
+    "citation": "54 U.S.C. § 104906(b)",
+    "sourceURL": "https://www.govinfo.gov/content/pkg/USCODE-2024-title54/html/USCODE-2024-title54-subtitleI-divsnA-chap1049-sec104906.htm"
+   }
+  },
+  {
+   "title": "Weapons on postal property",
+   "quote": {
+    "text": "( l ) Weapons and explosives. Notwithstanding the provisions of any other law, rule or regulation, no person while on postal property may carry firearms, other dangerous or deadly weapons, or explosives, either openly or concealed, or store the same on postal property, except for official purposes.",
+    "citation": "39 C.F.R. § 232.1(l)",
+    "sourceURL": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-39?part=232&section=232.1"
+   }
+  }
+ ],
+ "cases": [
+  {
+   "name": "District of Columbia v. Heller",
+   "court": "Supreme Court of the United States",
+   "year": 2008,
+   "quote": {
+    "text": "The Second Amendment protects an individual right to possess a firearm unconnected with service in a militia, and to use that arm for traditionally lawful purposes, such as self-defense within the home.",
+    "citation": "554 U.S. 570 (2008)",
+    "sourceURL": "https://www.supremecourt.gov/opinions/boundvolumes/554BV.pdf"
+   }
+  },
+  {
+   "name": "McDonald v. City of Chicago",
+   "court": "Supreme Court of the United States",
+   "year": 2010,
+   "quote": {
+    "text": "Justice Alito delivered the opinion of the Court with respect to Parts I, II–A, II–B, II–D, and III, concluding that the Fourteenth Amendment incorporates the Second Amendment right, recognized in Heller, to keep and bear arms for the purpose of self-defense.",
+    "citation": "561 U.S. 742 (2010)",
+    "sourceURL": "https://www.supremecourt.gov/opinions/boundvolumes/561BV.pdf"
+   }
+  },
+  {
+   "name": "New York State Rifle & Pistol Association, Inc. v. Bruen",
+   "court": "Supreme Court of the United States",
+   "year": 2022,
+   "quote": {
+    "text": "New York’s proper-cause requirement violates the Fourteenth Amendment by preventing law-abiding citizens with ordinary self-defense needs from exercising their right to keep and bear arms in public.",
+    "citation": "597 U.S. 1 (2022)",
+    "sourceURL": "https://www.supremecourt.gov/opinions/21pdf/20-843_7j80.pdf"
+   }
+  },
+  {
+   "name": "United States v. Rahimi",
+   "court": "Supreme Court of the United States",
+   "year": 2024,
+   "quote": {
+    "text": "The going armed laws provided for imprisonment, and if imprisonment was permissible to respond to the use of guns to threaten the physical safety of others, then the lesser restriction of temporary disarmament that Section 922(g)(8) imposes is also permissible.",
+    "citation": "602 U.S. 680 (2024)",
+    "sourceURL": "https://www.supremecourt.gov/opinions/23pdf/22-915_8o6b.pdf"
+   }
+  },
+  {
+   "name": "United States v. Hemani",
+   "court": "Supreme Court of the United States",
+   "year": 2026,
+   "quote": {
+    "text": "Held: The government’s prosecution of Mr. Hemani under §922(g)(3)’s unlawful user provision is inconsistent with the Second Amendment.",
+    "citation": "No. 24-1234 (U.S. June 18, 2026)",
+    "sourceURL": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf"
+   }
+  },
+  {
+   "name": "Wolford v. Lopez",
+   "court": "Supreme Court of the United States",
+   "year": 2026,
+   "quote": {
+    "text": "Held: Hawaii’s law prohibiting licensed concealed-carry permit holders from carrying handguns on private property open to the public without the property owner’s express authorization violates the Second and Fourteenth Amendments.",
+    "citation": "No. 24-1046 (U.S. June 25, 2026)",
+    "sourceURL": "https://www.supremecourt.gov/opinions/25pdf/24-1046_nmio.pdf"
+   }
+  }
+ ]
+}
