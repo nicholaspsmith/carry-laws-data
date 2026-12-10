@@ -7429,7 +7429,11 @@
     "permitName": "Concealed Handgun License",
     "issuingAgency": "New Mexico Department of Public Safety",
     "permitMinAge": 21,
-    "basis": null
+    "basis": {
+     "text": "A. Unlawful carrying of a deadly weapon consists of carrying a concealed loaded firearm or any other type of deadly weapon anywhere, except in the following cases:",
+     "citation": "NMSA 1978, § 30-7-2(A)",
+     "sourceURL": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18530/index.do"
+    }
    },
    "redFlag": {
     "hasLaw": true,
@@ -7616,7 +7620,11 @@
     "permitName": "Permit to Carry a Concealed Firearm",
     "issuingAgency": "County sheriff (any Nevada county for non-residents)",
     "permitMinAge": 21,
-    "basis": null
+    "basis": {
+     "text": "(d) Carry concealed upon his or her person any: (1) Explosive substance, other than ammunition or any components thereof; (2) Machete; or (3) Pistol, revolver or other firearm, other dangerous or deadly weapon or pneumatic gun.",
+     "citation": "NRS 202.350(1)(d)",
+     "sourceURL": "https://www.leg.state.nv.us/nrs/nrs-202.html"
+    }
    },
    "redFlag": {
     "hasLaw": true,
