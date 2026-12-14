@@ -8830,14 +8830,17 @@
       "sourceURL": "https://www.attorneygeneral.gov/for-the-public/concealed-carry-reciprocity/"
      },
      {
-      "text": "The Attorney General notes that Virginia terminated its agreement with Pennsylvania, with changes to reciprocity taking effect December 31, 2026 and July 1, 2027.",
-      "sourceURL": "https://www.attorneygeneral.gov/for-the-public/concealed-carry-reciprocity/"
+      "text": "Pennsylvania honors Virginia licenses only through a written agreement. Virginia ended that agreement effective December 31, 2026, so from that date Virginia licenses aren't honored in Pennsylvania.",
+      "sourceURL": "https://www.attorneygeneral.gov/wp-content/uploads/PA-CHP-Letter_Virgina.pdf"
      }
     ],
     "summary": "Pennsylvania honors licenses from the states on the Attorney General's reciprocity list, but only for holders who are both residents of the issuing state and 21 or older; Pennsylvania residents need a Pennsylvania license.",
     "sourceTitle": "PA Attorney General — Concealed Carry Reciprocity",
     "sourceURL": "https://www.attorneygeneral.gov/for-the-public/concealed-carry-reciprocity/",
-    "verifiedOn": "2026-12-01"
+    "verifiedOn": "2026-12-01",
+    "honoredIssuersUntil": {
+     "VA": "2026-12-31"
+    }
    }
   },
   {
