@@ -426,7 +426,7 @@
     "restrictions": [
      {
       "text": "By statute Alabama recognizes another state's license only while the license holder is not an Alabama resident (Ala. Code 13A-11-85(a)); Alabama residents need an Alabama permit or may carry under Alabama's permitless-carry law. The Alabama AG chart lists no age condition. A Texas DPS table describes a 2013 Alabama rule limited to residents of the issuing state aged 21; the current statute text does not contain it.",
-      "sourceURL": "https://law.counselstack.com/statute/al/13A-11-85"
+      "sourceURL": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2022RS/PrintFiles/218888-2.pdf"
      },
      {
       "text": "Out-of-state permit holders must carry their handgun in compliance with Alabama law while in the state.",
@@ -637,7 +637,7 @@
      },
      {
       "text": "A person holding a valid license issued by another state is entitled to the privileges and subject to the restrictions of the Arkansas concealed handgun carry subchapter.",
-      "sourceURL": "https://codes.findlaw.com/ar/title-5-criminal-offenses/ar-code-sect-5-73-321/"
+      "sourceURL": "https://media.ark.org/dps/Arkansas-Concealed-Handgun-Carry-Licensing-Code-5-73-301-through-5-73-329-August-3-2023_Attachment1.pdf"
      }
     ],
     "summary": "Arkansas acknowledges all concealed handgun carry licenses lawfully issued by another state.",
@@ -712,23 +712,7 @@
    "notes": [],
    "verifiedOn": "2026-12-03",
    "cases": [],
-   "reciprocity": {
-    "honors": "none",
-    "honoredIssuers": [],
-    "honoredPermits": [],
-    "excludedPermits": [],
-    "conditions": {
-     "minAge": null,
-     "residentsMustHoldHomePermit": false,
-     "nonresidentPermitsHonored": false,
-     "holderMustResideInIssuer": false
-    },
-    "restrictions": [],
-    "summary": "American Samoa licenses only shotguns and .22 rifles for possession and has no concealed-carry permit or recognition of other jurisdictions' permits.",
-    "sourceTitle": "A.S.C.A. 46.4221 — License required",
-    "sourceURL": "https://asbar.org/wp-content/uploads/attachments/criminal.pdf",
-    "verifiedOn": "2026-12-01"
-   }
+   "reciprocity": null
   },
   {
    "id": "AZ",
@@ -1512,8 +1496,8 @@
       "sourceURL": "https://cbi.colorado.gov/firearms/concealed-handgun-permit-chp-reciprocity"
      },
      {
-      "text": "Colorado does not recognize a permit issued to a non-resident of the issuing state, and a Colorado resident may carry concealed in Colorado only with a Colorado permit; the statute allows a person who has been a Colorado resident for no more than 90 days to rely on a permit from the issuing state.",
-      "sourceURL": "https://colorado.public.law/statutes/crs_18-12-213"
+      "text": "Colorado honors another state's permit only for a holder 21 or older who resides in the issuing state (shown by that state's ID), or who has been a Colorado resident for no more than 90 days (C.R.S. 18-12-213(1)).",
+      "sourceURL": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-18.pdf"
      }
     ],
     "summary": "Colorado honors a permit from a state that recognizes Colorado permits only for a holder 21 or older who lives in the issuing state and carries a matching state ID. Colorado residents and holders of non-resident permits are not covered.",
@@ -2500,16 +2484,16 @@
     "restrictions": [
      {
       "text": "Any person licensed to carry a weapon in any other state may carry a weapon in Georgia, but must carry in compliance with Georgia law (O.C.G.A. 16-11-126(d)(1)(A)). The statute states no age, residency or issuing-state condition for the visitor.",
-      "sourceURL": "https://codes.findlaw.com/ga/title-16-crimes-and-offenses/ga-code-sect-16-11-126/"
+      "sourceURL": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t16-ch7-11-(v14a)-pdf.pdf"
      },
      {
       "text": "The under-21 clause in 16-11-126(d)(1)(B) concerns whether other states must honor Georgia licenses held by people under 21; it is not a condition on visitors to Georgia.",
-      "sourceURL": "https://codes.findlaw.com/ga/title-16-crimes-and-offenses/ga-code-sect-16-11-126/"
+      "sourceURL": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t16-ch7-11-(v14a)-pdf.pdf"
      }
     ],
     "summary": "Georgia authorizes anyone licensed to carry a weapon in another state to carry in Georgia, in compliance with Georgia law, with no stated age or residency condition.",
-    "sourceTitle": "O.C.G.A. 16-11-126(d) (FindLaw, current as of 2024-03-28)",
-    "sourceURL": "https://codes.findlaw.com/ga/title-16-crimes-and-offenses/ga-code-sect-16-11-126/",
+    "sourceTitle": "O.C.G.A. § 16-11-126(d) — Licensed out-of-state carriers (2025 Supp.)",
+    "sourceURL": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t16-ch7-11-(v14a)-pdf.pdf",
     "verifiedOn": "2026-12-01"
    }
   },
@@ -2641,9 +2625,9 @@
      "holderMustResideInIssuer": false
     },
     "restrictions": [],
-    "summary": "Guam makes it unlawful to carry a firearm concealed without a Guam license endorsed on a Guam Firearms Identification Card; no out-of-state license is recognized.",
-    "sourceTitle": "10 GCA 60109 — Concealed firearms",
-    "sourceURL": "https://statecodesfiles.justia.com/guam/2022/title-10/division-3/chapter-60/chapter-60.pdf",
+    "summary": "Guam makes it unlawful to carry a firearm concealed without a Guam license endorsed on a Guam Firearms Identification Card; the statute has no provision recognizing out-of-state licenses.",
+    "sourceTitle": "10 GCA §§ 60109, 60109.1 — Concealed firearms",
+    "sourceURL": "https://col.guamcourts.gov/sites/default/files/10gc060.pdf",
     "verifiedOn": "2026-12-01"
    }
   },
@@ -6065,10 +6049,6 @@
      "holderMustResideInIssuer": false
     },
     "restrictions": [
-     {
-      "text": "The out-of-state license must be valid, unrevoked and unexpired.",
-      "sourceURL": "https://codes.findlaw.com/ms/title-45-public-safety-and-good-order/ms-code-sect-45-9-101/"
-     },
      {
       "text": "Mississippi DPS may sign written reciprocity agreements only for states that require one before recognizing a Mississippi license; Mississippi itself recognizes any valid, unrevoked and unexpired out-of-state license without an agreement.",
       "sourceURL": "https://www.driverservicebureau.dps.ms.gov/node/51"
@@ -9598,11 +9578,7 @@
      },
      {
       "text": "A permit holder who becomes a Tennessee resident must obtain a Tennessee handgun permit within six months of establishing residency; if denied, the other state's permit no longer allows carry.",
-      "sourceURL": "https://codes.findlaw.com/tn/title-39-criminal-offenses/tn-code-sect-39-17-1351/"
-     },
-     {
-      "text": "A nonresident employed in Tennessee on a regular basis (at least 30 hours a week for six consecutive months) has a limited period to obtain a Tennessee enhanced permit.",
-      "sourceURL": "https://codes.findlaw.com/tn/title-39-criminal-offenses/tn-code-sect-39-17-1351/"
+      "sourceURL": "https://www.tn.gov/safety/tnhp/handgun/reciprocity.html"
      }
     ],
     "summary": "Tennessee treats any facially valid handgun permit issued by another state as a Tennessee permit for non-residents, for handguns only.",
@@ -10155,7 +10131,8 @@
     "summary": "Until July 1, 2027, Virginia honors a valid concealed handgun permit or license from any state for holders 21 or older, subject to ID, verification and no prior Virginia permit revocation.",
     "sourceTitle": "Code of Virginia § 18.2-308.014 — Reciprocity",
     "sourceURL": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.014/",
-    "verifiedOn": "2026-12-01"
+    "verifiedOn": "2026-12-01",
+    "validUntil": "2027-07-01"
    }
   },
   {

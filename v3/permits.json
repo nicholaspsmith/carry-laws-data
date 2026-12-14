@@ -619,7 +619,13 @@
    "tier": null,
    "minAge": 21,
    "sourceURL": "https://www.nysenate.gov/legislation/laws/PEN/400.00",
-   "verifiedOn": "2026-12-01"
+   "verifiedOn": "2026-12-01",
+   "limits": [
+    {
+     "text": "A license issued outside New York City isn't valid in the city unless the city's police commissioner issues a special permit; passing through with the firearm in a locked container on a continuous trip is allowed.",
+     "sourceURL": "https://www.nysenate.gov/legislation/laws/PEN/400.00"
+    }
+   ]
   },
   {
    "id": "OH-CHL",
