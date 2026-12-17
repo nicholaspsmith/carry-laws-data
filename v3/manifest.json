@@ -1,8 +1,8 @@
 {
-  "dataVersion" : 202612171525,
+  "dataVersion" : 202612172150,
   "files" : {
     "federal.json" : "9da56adf2c5a05ee3d1842935e03a0b6270178fa68b7858339f43b58b8a6f48d",
-    "jurisdictions.json" : "fee080dc79624315024040aecf6f0ff9c17fbc211c4055844da1400371698975",
+    "jurisdictions.json" : "1719d18af1798ddde92dc5032c5deda57fa66157106eec296af189322ba69172",
     "permits.json" : "04b1d6ff96bac4e74b3d63123bd8293d8956a294ca9ea34461e4bf863ec54ffb"
   },
   "publishedOn" : "2026-12-17",
