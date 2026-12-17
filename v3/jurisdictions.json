@@ -245,7 +245,23 @@
     "verifiedOn": "2026-12-01"
    },
    "verifiedOn": "2026-12-03",
-   "cases": []
+   "cases": [],
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   }
   },
   {
    "id": "AL",
@@ -437,6 +453,22 @@
     "sourceTitle": "Alabama Attorney General — Reciprocity of Concealed Carry Permits",
     "sourceURL": "https://www.alabamaag.gov/wp-content/uploads/2023/06/ReciprocityOfConcealedCarryPermits.pdf",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -644,6 +676,22 @@
     "sourceTitle": "Arkansas State Police — Concealed Handgun Carry Licensing",
     "sourceURL": "https://www.dps.arkansas.gov/law-enforcement/arkansas-state-police/services-programs/concealed-handgun-carry-licensing/",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -712,7 +760,9 @@
    "notes": [],
    "verifiedOn": "2026-12-03",
    "cases": [],
-   "reciprocity": null
+   "reciprocity": null,
+   "magazines": null,
+   "assaultWeapons": null
   },
   {
    "id": "AZ",
@@ -948,7 +998,23 @@
     "verifiedOn": "2026-12-01"
    },
    "verifiedOn": "2026-12-03",
-   "cases": []
+   "cases": [],
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   }
   },
   {
    "id": "CA",
@@ -1216,6 +1282,49 @@
     "sourceTitle": "California DOJ — Firearms FAQs",
     "sourceURL": "https://oag.ca.gov/firearms/pubfaqs",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) Except as provided in Article 2 (commencing with Section 32400) of this chapter and in Chapter 1 (commencing with Section 17700) of Division 2 of Title 2, any person in this state who manufactures or causes to be manufactured, imports into the state, keeps for sale, or offers or exposes for sale, or who gives, lends, buys, or receives any large-capacity magazine is punishable by imprisonment in a county jail not exceeding one year or imprisonment pursuant to subdivision (h) of Section 1170.",
+      "citation": "Cal. Penal Code § 32310(a)",
+      "sourceURL": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=32310"
+     },
+     {
+      "text": "(c) Except as provided in Article 2 (commencing with Section 32400) of this chapter and in Chapter 1 (commencing with Section 17700) of Division 2 of Title 2, commencing July 1, 2017, any person in this state who possesses any large-capacity magazine, regardless of the date the magazine was acquired, is guilty of an infraction punishable by a fine not to exceed one hundred dollars ($100) per large-capacity magazine, or is guilty of a misdemeanor punishable by a fine not to exceed one hundred dollars ($100) per large-capacity magazine, by imprisonment in a county jail not to exceed one year, or by both that fine and imprisonment.",
+      "citation": "Cal. Penal Code § 32310(c)",
+      "sourceURL": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=32310"
+     },
+     {
+      "text": "As used in this part, “large-capacity magazine” means any ammunition feeding device with the capacity to accept more than 10 rounds,",
+      "citation": "Cal. Penal Code § 16740",
+      "sourceURL": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=16740"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) Any person who, within this state, possesses any assault weapon, except as provided in this chapter, shall be punished by imprisonment in a county jail for a period not exceeding one year, or by imprisonment pursuant to subdivision (h) of Section 1170.",
+      "citation": "Cal. Penal Code § 30605(a)",
+      "sourceURL": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=30605"
+     },
+     {
+      "text": "(a) Any person who, within this state, manufactures or causes to be manufactured, distributes, transports, or imports into the state, keeps for sale, or offers or exposes for sale, or who gives or lends any assault weapon or any .50 BMG rifle, except as provided by this chapter, is guilty of a felony, and upon conviction shall be punished by imprisonment pursuant to subdivision (h) of Section 1170 for four, six, or eight years.",
+      "citation": "Cal. Penal Code § 30600(a)",
+      "sourceURL": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=30600"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -1504,6 +1613,38 @@
     "sourceTitle": "Colorado Bureau of Investigation — CHP Reciprocity",
     "sourceURL": "https://cbi.colorado.gov/firearms/concealed-handgun-permit-chp-reciprocity",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 15,
+    "maxRoundsLongGun": 15,
+    "grandfatheredBefore": "2013-07-01",
+    "basis": [
+     {
+      "text": "(1) (a) Except as otherwise provided in this section, a person who sells, transfers, or possesses a large-capacity magazine commits a class 1 misdemeanor.",
+      "citation": "C.R.S. 18-12-302(1)(a)",
+      "sourceURL": "https://olls.info/crs/crs2026-title-18.pdf"
+     },
+     {
+      "text": "(2) (a) A person may possess a large-capacity magazine if he or she: (I) Owns the large-capacity magazine on July 1, 2013; and (II) Maintains continuous possession of the large-capacity magazine.",
+      "citation": "C.R.S. 18-12-302(2)(a)",
+      "sourceURL": "https://olls.info/crs/crs2026-title-18.pdf"
+     },
+     {
+      "text": "(I) A fixed or detachable magazine, box, drum, feed strip, or similar device capable of accepting, or that is designed to be readily converted to accept, more than fifteen rounds of ammunition;",
+      "citation": "C.R.S. 18-12-301(2)(a)(I)",
+      "sourceURL": "https://olls.info/crs/crs2026-title-18.pdf"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -1676,6 +1817,59 @@
     "sourceTitle": "Conn. Gen. Stat. §§ 29-28 and 29-35",
     "sourceURL": "https://cga.ct.gov/current/pub/chap_529.htm",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": "2013-04-04",
+    "basis": [
+     {
+      "text": "(1) “Large capacity magazine” means any firearm magazine, belt, drum, feed strip or similar device that has the capacity of, or can be readily restored or converted to accept, more than ten rounds of ammunition",
+      "citation": "Conn. Gen. Stat. § 53-202w(a)(1)",
+      "sourceURL": "https://www.cga.ct.gov/current/pub/chap_943.htm"
+     },
+     {
+      "text": "(c) Except as provided in this section and section 53-202x , any person who possesses a large capacity magazine shall be guilty of a (1) class D felony if such person is ineligible to possess a firearm under state or federal law, or (2) class A misdemeanor if such person is not ineligible to possess a firearm under state or federal law.",
+      "citation": "Conn. Gen. Stat. § 53-202w(c)",
+      "sourceURL": "https://www.cga.ct.gov/current/pub/chap_943.htm"
+     },
+     {
+      "text": "(b) Except as provided in this section, on and after April 5, 2013, any person who, within this state, distributes, imports into this state, keeps for sale, offers or exposes for sale, or purchases a large capacity magazine shall be guilty of a class D felony.",
+      "citation": "Conn. Gen. Stat. § 53-202w(b)",
+      "sourceURL": "https://www.cga.ct.gov/current/pub/chap_943.htm"
+     },
+     {
+      "text": "(2) “Lawfully possesses”, with respect to a large capacity magazine, means that a person has (A) actual and lawful possession of the large capacity magazine, (B) constructive possession of the large capacity magazine pursuant to a lawful purchase of a firearm that contains a large capacity magazine that was transacted prior to or on April 4, 2013",
+      "citation": "Conn. Gen. Stat. § 53-202w(a)(2)",
+      "sourceURL": "https://www.cga.ct.gov/current/pub/chap_943.htm"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) Except as provided in section 53-202e , any person who, within this state, possesses an assault weapon, except as provided in sections 53-202a to 53-202k , inclusive, and 53-202o , shall be guilty of a class D felony",
+      "citation": "Conn. Gen. Stat. § 53-202c(a)",
+      "sourceURL": "https://www.cga.ct.gov/current/pub/chap_943.htm"
+     },
+     {
+      "text": "(a)(1) Any person who, within this state, distributes, transports or imports into the state, keeps for sale, or offers or exposes for sale, or who gives any assault weapon, except as provided by sections 53-202a to 53-202k , inclusive, shall be guilty of a class C felony",
+      "citation": "Conn. Gen. Stat. § 53-202b(a)(1)",
+      "sourceURL": "https://www.cga.ct.gov/current/pub/chap_943.htm"
+     },
+     {
+      "text": "(2) The person lawfully possessed the assault weapon on April 4, 2013, under the provisions of sections 53-202a to 53-202k , inclusive, in effect on January 1, 2013;",
+      "citation": "Conn. Gen. Stat. § 53-202c(d)(2)",
+      "sourceURL": "https://www.cga.ct.gov/current/pub/chap_943.htm"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -1895,6 +2089,54 @@
     "sourceTitle": "DC Government — Know Before You Go (firearms)",
     "sourceURL": "https://marchforourlives.dc.gov/page/know-you-go-0",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(b) No person in the District shall knowingly possess, sell, or transfer any ammunition feeding device that is, in fact, a large capacity ammunition feeding device regardless of whether the device is attached to a firearm.",
+      "citation": "D.C. Code § 7-2506.01(b)",
+      "sourceURL": "https://code.dccouncil.gov/us/dc/council/code/sections/7-2506.01"
+     },
+     {
+      "text": "(c) For the purposes of this section, the term \"large capacity ammunition feeding device\" means a magazine, belt, drum, feed strip, or similar device that has a capacity of, or that can be readily restored or converted to accept, more than 10 rounds of ammunition.",
+      "citation": "D.C. Code § 7-2506.01(c)",
+      "sourceURL": "https://code.dccouncil.gov/us/dc/council/code/sections/7-2506.01"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) Except as otherwise provided in this unit, no person or organization in the District of Columbia (“District”) shall receive, possess, control, transfer, offer for sale, sell, give, or deliver any destructive device, and no person or organization in the District shall possess or control any firearm, unless the person or organization holds a valid registration certificate for the firearm.",
+      "citation": "D.C. Code § 7-2502.01(a)",
+      "sourceURL": "https://code.dccouncil.gov/us/dc/council/code/sections/7-2502.01"
+     },
+     {
+      "text": "(a) A registration certificate shall not be issued for a: (1) Sawed-off shotgun;",
+      "citation": "D.C. Code § 7-2502.02(a)(1)",
+      "sourceURL": "https://code.dccouncil.gov/us/dc/council/code/sections/7-2502.02"
+     },
+     {
+      "text": "(6) An assault weapon; (7) A .50 BMG rifle;",
+      "citation": "D.C. Code § 7-2502.02(a)(6)",
+      "sourceURL": "https://code.dccouncil.gov/us/dc/council/code/sections/7-2502.02"
+     },
+     {
+      "text": "(3A)(A) “Assault weapon” means: (i) The following semiautomatic firearms: (I) All of the following specified rifles: (aa) All AK series including, but not limited to, the models identified as follows: (1) Made in China AK, AKM, AKS, AK47, AK47S, 56, 56S, 84S, and 86S; (2) Norinco (all models); (3) Poly Technologies (all models); (4) MAADI AK47 and ARM; and (5) Mitchell (all models). (bb) UZI and Galil; (cc) Beretta AR-70; (dd) CETME Sporter; (ee) Colt AR-15 series;",
+      "citation": "D.C. Code § 7-2501.01(3A)(A)(i)(I)",
+      "sourceURL": "https://code.dccouncil.gov/us/dc/council/code/sections/7-2501.01"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -2111,6 +2353,49 @@
     "sourceTitle": "Delaware Department of Justice — Concealed Carry Deadly Weapons (CCDW)",
     "sourceURL": "https://attorneygeneral.delaware.gov/criminal/concealed-carry-deadly-weapons-ccdw/",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 17,
+    "maxRoundsLongGun": 17,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(2) a. “Large-capacity magazine” means any ammunition feeding device capable of accepting, or that can readily be converted to hold, more than 17 rounds of ammunition.",
+      "citation": "11 Del. C. § 1468(2)a.",
+      "sourceURL": "https://delcode.delaware.gov/title11/c005/sc07/index.html"
+     },
+     {
+      "text": "(a) Except as otherwise provided in subsections (c) through (e) of this section, it is unlawful for a person to manufacture, sell, offer for sale, purchase, receive, transfer, or possess a large-capacity magazine.",
+      "citation": "11 Del. C. § 1469(a)",
+      "sourceURL": "https://delcode.delaware.gov/title11/c005/sc07/index.html"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": "2022-06-30",
+    "basis": [
+     {
+      "text": "(a) Prohibitions. — Except as provided in subsection (b) or (c) of this section, it is unlawful for a person to do any of the following: (1) Transport an assault weapon into this State. (2) Manufacture, sell, offer to sell, transfer, purchase, receive, or possess an assault weapon.",
+      "citation": "11 Del. C. § 1466(a)",
+      "sourceURL": "https://delcode.delaware.gov/title11/c005/sc07/index.html"
+     },
+     {
+      "text": "(3) A person who lawfully possessed, or completed a purchase of an assault weapon prior to June 30, 2022, may possess and transport the assault weapon on or after June 30, 2022, only under the following circumstances:",
+      "citation": "11 Del. C. § 1466(c)(3)",
+      "sourceURL": "https://delcode.delaware.gov/title11/c005/sc07/index.html"
+     },
+     {
+      "text": "(4) “Assault weapon” means any of the following: a. An assault long gun. b. An assault pistol. c. A copycat weapon.",
+      "citation": "11 Del. C. § 1465(4)",
+      "sourceURL": "https://delcode.delaware.gov/title11/c005/sc07/index.html"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -2328,6 +2613,22 @@
     "sourceTitle": "Florida Statutes § 790.015 — Nonresidents; reciprocity",
     "sourceURL": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0790/Sections/0790.015.html",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -2495,6 +2796,22 @@
     "sourceTitle": "O.C.G.A. § 16-11-126(d) — Licensed out-of-state carriers (2025 Supp.)",
     "sourceURL": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t16-ch7-11-(v14a)-pdf.pdf",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -2629,6 +2946,22 @@
     "sourceTitle": "10 GCA §§ 60109, 60109.1 — Concealed firearms",
     "sourceURL": "https://col.guamcourts.gov/sites/default/files/10gc060.pdf",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -2890,6 +3223,44 @@
     "sourceTitle": "HRS 134-9 — Licenses to carry",
     "sourceURL": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0009.htm",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(c) The manufacture, possession, sale, barter, trade, gift, transfer, or acquisition of detachable ammunition magazines with a capacity in excess of ten rounds that are designed for or capable of use with a pistol shall be prohibited.",
+      "citation": "Haw. Rev. Stat. § 134-8(c)",
+      "sourceURL": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0008.htm"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) The manufacture, possession, sale, barter, trade, gift, transfer, or acquisition of any of the following shall be prohibited: assault pistols, except as provided by section 134-4(e);",
+      "citation": "Haw. Rev. Stat. § 134-8(a)",
+      "sourceURL": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0008.htm"
+     },
+     {
+      "text": "(e) After July 1, 1992, no person shall bring or cause to be brought into the State an assault pistol.",
+      "citation": "Haw. Rev. Stat. § 134-4(e)",
+      "sourceURL": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0004.htm"
+     },
+     {
+      "text": "\"Assault pistol\" means a semiautomatic pistol that accepts a detachable magazine and has two or more of the following characteristics:",
+      "citation": "Haw. Rev. Stat. § 134-1",
+      "sourceURL": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0001.htm"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -3082,6 +3453,22 @@
     "sourceTitle": "Iowa Code 724.11A - Recognition",
     "sourceURL": "https://www.legis.iowa.gov/docs/code/724.11A.pdf",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -3310,6 +3697,22 @@
     "sourceTitle": "Idaho Attorney General — Concealed Weapons",
     "sourceURL": "https://ag.idaho.gov/office-resources/concealed-weapons/",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -3600,6 +4003,54 @@
     "sourceTitle": "Illinois State Police - Transporting Your Firearm (FAQ)",
     "sourceURL": "https://isp.illinois.gov/StaticFiles/docs/FSB/General%20Information/1-154%20-%20Transporting%20Your%20Firearm.pdf",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 15,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": "2023-01-10",
+    "basis": [
+     {
+      "text": "(1) a magazine, belt, drum, feed strip, or similar device that has a capacity of, or that can be readily restored or converted to accept, more than 10 rounds of ammunition for long guns and more than 15 rounds of ammunition for handguns; or",
+      "citation": "720 ILCS 5/24-1.10(a)",
+      "sourceURL": "https://www.ilga.gov/Documents/legislation/ilcs/documents/072000050K24-1.10.htm"
+     },
+     {
+      "text": "(c) Except as provided in subsections (d), (e), and (f), and beginning 90 days after January 10, 2023 (the effective date of Public Act 102-1116), it is unlawful to knowingly possess a large capacity ammunition feeding device.",
+      "citation": "720 ILCS 5/24-1.10(c)",
+      "sourceURL": "https://www.ilga.gov/Documents/legislation/ilcs/documents/072000050K24-1.10.htm"
+     },
+     {
+      "text": "(d) Subsection (c) does not apply to a person's possession of a large capacity ammunition feeding device if the person lawfully possessed that large capacity ammunition feeding device before January 10, 2023 (the effective date of Public Act 102-1116), provided that the person shall possess such device only:",
+      "citation": "720 ILCS 5/24-1.10(d)",
+      "sourceURL": "https://www.ilga.gov/Documents/legislation/ilcs/documents/072000050K24-1.10.htm"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": "2023-01-10",
+    "basis": [
+     {
+      "text": "(A) A semiautomatic rifle that has the capacity to accept a detachable magazine or that may be readily modified to accept a detachable magazine, if the firearm has one or more of the following: (i) a pistol grip or thumbhole stock;",
+      "citation": "720 ILCS 5/24-1.9(a)(1)(A)",
+      "sourceURL": "https://www.ilga.gov/Documents/legislation/ilcs/documents/072000050K24-1.9.htm"
+     },
+     {
+      "text": "(c) Except as otherwise provided in subsection (d), beginning January 1, 2024, it is unlawful for any person within this State to knowingly possess an assault weapon, assault weapon attachment, .50 caliber rifle, or .50 caliber cartridge.",
+      "citation": "720 ILCS 5/24-1.9(c)",
+      "sourceURL": "https://www.ilga.gov/Documents/legislation/ilcs/documents/072000050K24-1.9.htm"
+     },
+     {
+      "text": "an affirmation that the affiant: (i) possessed an assault weapon, assault weapon attachment, .50 caliber rifle, or .50 caliber cartridge before January 10, 2023 (the effective date of Public Act 102-1116);",
+      "citation": "720 ILCS 5/24-1.9(d)(2)",
+      "sourceURL": "https://www.ilga.gov/Documents/legislation/ilcs/documents/072000050K24-1.9.htm"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -3699,6 +4150,22 @@
     "sourceTitle": "Indiana State Police FAQ - Does Indiana honor handgun licenses from other states",
     "sourceURL": "https://faqs.in.gov/hc/en-us/articles/115005236008-Does-Indiana-honor-handgun-licenses-from-other-states",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -3935,6 +4402,22 @@
     "sourceTitle": "K.S.A. 75-7c03 - Licenses; recognition of other jurisdictions",
     "sourceURL": "https://ksrevisor.gov/statutes/chapters/ch75/075_007c_0003.html",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -4151,6 +4634,22 @@
     "sourceTitle": "Kentucky State Police — CCDW FAQs / KRS 237.110",
     "sourceURL": "https://www.kentuckystatepolice.ky.gov/ccdw-faqs",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -4360,6 +4859,22 @@
     "sourceTitle": "Louisiana State Police — Reciprocity",
     "sourceURL": "https://lsp.org/services/concealed-handgun-information/reciprocity/",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -4505,6 +5020,54 @@
     "sourceTitle": "Mass. Gen. Laws ch. 269 § 10 and ch. 140 §§ 129C, 131F",
     "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter269/Section10",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": "1994-09-13",
+    "basis": [
+     {
+      "text": "(a) No person shall possess, own, offer for sale, sell or otherwise transfer in the commonwealth or import into the commonwealth an assault-style firearm, or a large capacity feeding device.",
+      "citation": "M.G.L. c. 140, § 131M(a)",
+      "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131M"
+     },
+     {
+      "text": "(c) Subsection (a) shall not apply to large capacity feeding devices lawfully possessed on September 13, 1994 only if such possession is:",
+      "citation": "M.G.L. c. 140, § 131M(c)",
+      "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131M"
+     },
+     {
+      "text": "(i) a fixed or detachable magazine, belt, drum, feed strip or similar device that has a capacity of, or that can be readily converted to accept, more than 10 rounds of ammunition or more than 5 shotgun shells;",
+      "citation": "M.G.L. c. 140, § 121",
+      "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": "2024-08-01",
+    "basis": [
+     {
+      "text": "(a) No person shall possess, own, offer for sale, sell or otherwise transfer in the commonwealth or import into the commonwealth an assault-style firearm, or a large capacity feeding device.",
+      "citation": "M.G.L. c. 140, § 131M(a)",
+      "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131M"
+     },
+     {
+      "text": "(b) Subsection (a) shall not apply to an assault-style firearm lawfully possessed within the commonwealth on August 1, 2024, by an owner in possession of a license to carry issued under section 131 or by a holder of a license to sell under section 122; provided, that the assault-style firearm shall be registered in accordance with section 121B and serialized in accordance with section 121C.",
+      "citation": "M.G.L. c. 140, § 131M(b)",
+      "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131M"
+     },
+     {
+      "text": "(a) a semiautomatic, centerfire rifle with the capacity to accept a detachable feeding device and includes at least 2 of the following features: (i) a folding or telescopic stock; (ii) a thumbhole stock or pistol grip;",
+      "citation": "M.G.L. c. 140, § 121",
+      "sourceURL": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -4690,6 +5253,44 @@
     "sourceTitle": "Maryland State Police — Wear & Carry Permit FAQ",
     "sourceURL": "https://mdsp.maryland.gov/firearms-permits-professional-licenses/wear-carry-permit",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "sale",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "A person may not manufacture, sell, offer for sale, purchase, receive, or transfer a detachable magazine that has a capacity of more than 10 rounds of ammunition for a firearm.",
+      "citation": "Md. Code, Criminal Law § 4-305(b)",
+      "sourceURL": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=4-305&enactments=false"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) Except as provided in subsection (b) of this section, a person may not: (1) transport an assault weapon into the State; or (2) possess, sell, offer to sell, transfer, purchase, or receive an assault weapon.",
+      "citation": "Md. Code, Criminal Law § 4-303(a)",
+      "sourceURL": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=4-303&enactments=false"
+     },
+     {
+      "text": "(3) A person who lawfully possessed, has a purchase order for, or completed an application to purchase an assault long gun or a copycat weapon before October 1, 2013, may: (i) possess and transport the assault long gun or copycat weapon; or",
+      "citation": "Md. Code, Criminal Law § 4-303(b)(3)",
+      "sourceURL": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=4-303&enactments=false"
+     },
+     {
+      "text": "(d) “Assault weapon” means: (1) an assault long gun; (2) an assault pistol; or (3) a copycat weapon.",
+      "citation": "Md. Code, Criminal Law § 4-301(d)",
+      "sourceURL": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=4-301&enactments=false"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -4890,6 +5491,22 @@
     "sourceTitle": "Maine State Police - Concealed Handgun Reciprocity",
     "sourceURL": "https://www.maine.gov/dps/msp/licenses-permits/concealed-carry-maine/reciprocity",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -5169,6 +5786,22 @@
     "sourceTitle": "Michigan Compiled Laws 28.432a (Firearms Act, section 12a)",
     "sourceURL": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-28-432a",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -5409,6 +6042,22 @@
     "sourceTitle": "Minnesota DPS/BCA - Permit to Carry Reciprocity",
     "sourceURL": "https://dps.mn.gov/divisions/bca/public-services/firearms-information/permit-carry-reciprocity",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -5665,6 +6314,22 @@
     "sourceTitle": "Missouri Revised Statutes 571.030",
     "sourceURL": "https://revisor.mo.gov/main/OneSection.aspx?section=571.030&bid=-1",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -5898,6 +6563,44 @@
     "sourceTitle": "6 CMC 10205 — Authority to carry firearms",
     "sourceURL": "https://cnmilaw.gov/legacy/pdf/cmc_section/T6/10205.pdf",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(b) No person in the Commonwealth shall possess, sell, or transfer any large capacity ammunition feeding device regardless of whether the device is attached to a firearm. For the purposes of this subsection, the term “large capacity ammunition feeding device” means a magazine, belt, drum, feed strip, or similar device that has a capacity of, or that can be readily restored or converted to accept, more than 10 rounds of ammunition.",
+      "citation": "6 CMC § 10207(b)",
+      "sourceURL": "https://cnmilaw.gov/legacy/pdf/cmc_section/T6/10207.pdf"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) No person shall possess: (1) sawed-off shotgun; (2) a silencer, sound suppressor or sound moderator; (3) machine gun; (4) short-barreled rifle; (5) an assault weapon;",
+      "citation": "6 CMC § 10208(a)(5)",
+      "sourceURL": "https://cnmilaw.gov/legacy/pdf/cmc_section/T6/10208.pdf"
+     },
+     {
+      "text": "(ii) a semiautomatic pistol that has the capacity to accept a detachable magazine and any one of the following: (A) a threaded barrel, capable of accepting a flash suppressor, forward handgrip, or silencer, sound suppressor or sound moderator; (B) a second handgrip;",
+      "citation": "6 CMC § 10101(f)(1)(ii)",
+      "sourceURL": "https://cnmilaw.gov/legacy/pdf/cmc_section/T6/10101.pdf"
+     },
+     {
+      "text": "(iii) a semiautomatic shotgun that has one or more of the following: (A) a folding or telescoping stock; (B) a pistol grip that protrudes conspicuously beneath the action of the weapon; (C) a thumbhole stock; or (D) a vertical handgrip;",
+      "citation": "6 CMC § 10101(f)(1)(iii)",
+      "sourceURL": "https://cnmilaw.gov/legacy/pdf/cmc_section/T6/10101.pdf"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -6058,6 +6761,22 @@
     "sourceTitle": "Mississippi DPS — Firearm Permit reciprocity FAQ",
     "sourceURL": "https://www.driverservicebureau.dps.ms.gov/node/51",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -6317,6 +7036,22 @@
     "sourceTitle": "Montana Department of Justice — Concealed Weapons",
     "sourceURL": "https://dojmt.gov/dci-home/concealed-weapons/",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -6541,6 +7276,22 @@
     "sourceTitle": "N.C.G.S. § 14-415.24 — Reciprocity; out-of-state handgun permits",
     "sourceURL": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_14/GS_14-415.24.html",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -6781,6 +7532,22 @@
     "sourceTitle": "North Dakota Attorney General — Reciprocity with Other States",
     "sourceURL": "https://attorneygeneral.nd.gov/public-safety/concealed-weapon-licenses-2/reciprocity-with-other-states/",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -7022,7 +7789,23 @@
    ],
    "verifiedOn": "2026-12-03",
    "kind": "state",
-   "reciprocity": null
+   "reciprocity": null,
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   }
   },
   {
    "id": "NH",
@@ -7154,6 +7937,22 @@
     "sourceTitle": "RSA 159:6-d - Reciprocal Agreements",
     "sourceURL": "https://gc.nh.gov/rsa/html/XII/159/159-6-d.htm",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -7395,6 +8194,44 @@
     "sourceTitle": "New Jersey State Police — Concealed Carry Facts & FAQs",
     "sourceURL": "https://njsp.njoag.gov/concealed-carry-facts-faqs/",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "j. Any person who knowingly has in his possession a large capacity ammunition magazine is guilty of a crime of the fourth degree unless the person has registered: (1) an assault firearm pursuant to section 11 of P.L.1990, c.32 (C.2C:58-12) and the magazine is maintained and used in connection with participation in competitive shooting matches sanctioned by the Director of Civilian Marksmanship of the United States Department of the Army; or (2) a firearm with a fixed magazine capacity or detachable magazine capable of holding up to 15 rounds pursuant to section 7 of P.L.2018, c.39 (C.2C:39-20).",
+      "citation": "N.J.S.A. 2C:39-3(j), as enacted by P.L. 2018, c. 39",
+      "sourceURL": "https://pub.njleg.state.nj.us/Bills/2018/PL18/39_.HTM"
+     },
+     {
+      "text": "y. \"Large capacity ammunition magazine\" means a box, drum, tube or other container which is capable of holding more than 10 rounds of ammunition to be fed continuously and directly therefrom into a semi-automatic firearm. The term shall not include an attached tubular device which is capable of holding only .22 caliber rimfire ammunition.",
+      "citation": "N.J.S.A. 2C:39-1(y), as in P.L. 2022, c. 54",
+      "sourceURL": "https://pub.njleg.state.nj.us/Bills/2022/PL22/54_.HTM"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "f. Assault firearms. Any person who knowingly has in his possession an assault firearm is guilty of a crime of the second degree except if the assault firearm is licensed pursuant to N.J.S.2C:58-5; registered pursuant to section 11 of P.L.1990, c.32 (C.2C:58-12); or rendered inoperable pursuant to section 12 of P.L.1990, c.32 (C.2C:58-13).",
+      "citation": "N.J.S.A. 2C:39-5(f), as in P.L. 2013, c. 113",
+      "sourceURL": "https://pub.njleg.state.nj.us/Bills/2012/PL13/113_.HTM"
+     },
+     {
+      "text": "w. \"Assault firearm\" means: (1) The following firearms: Algimec AGM1 type Any shotgun with a revolving cylinder such as the \"Street Sweeper\" or \"Striker 12\" Armalite AR-180 type Australian Automatic Arms SAR Avtomat Kalashnikov type semi-automatic firearms Beretta AR-70 and BM59 semi-automatic firearms Bushmaster Assault Rifle Calico M-900 Assault carbine and M-900 CETME G3 Chartered Industries of Singapore SR-88 type Colt AR-15 and CAR-15 series",
+      "citation": "N.J.S.A. 2C:39-1(w)(1), as in P.L. 2022, c. 54",
+      "sourceURL": "https://pub.njleg.state.nj.us/Bills/2022/PL22/54_.HTM"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -7585,7 +8422,9 @@
     "sourceTitle": "New Mexico DPS — Concealed Carry Licenses (Recognition and Reciprocity)",
     "sourceURL": "https://www.dps.nm.gov/law-enforcement-records-bureau/concealed-carry-licenses/",
     "verifiedOn": "2026-12-01"
-   }
+   },
+   "magazines": null,
+   "assaultWeapons": null
   },
   {
    "id": "NV",
@@ -7834,7 +8673,23 @@
     "verifiedOn": "2026-12-01"
    },
    "verifiedOn": "2026-12-03",
-   "cases": []
+   "cases": [],
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   }
   },
   {
    "id": "NY",
@@ -8038,6 +8893,44 @@
     "sourceTitle": "N.Y. Penal Law § 265.20",
     "sourceURL": "https://www.nysenate.gov/legislation/laws/PEN/265.20",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "23. \"Large capacity ammunition feeding device\" means a magazine, belt, drum, feed strip, or similar device, that has a capacity of, or that can be readily restored or converted to accept, more than ten rounds of ammunition;",
+      "citation": "N.Y. Penal Law 265.00(23)",
+      "sourceURL": "https://www.nysenate.gov/legislation/laws/PEN/265.00"
+     },
+     {
+      "text": "(8) Such person possesses a large capacity ammunition feeding device;",
+      "citation": "N.Y. Penal Law 265.02(8)",
+      "sourceURL": "https://www.nysenate.gov/legislation/laws/PEN/265.02"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "22. \"Assault weapon\" means (a) a semiautomatic rifle that has an ability to accept a detachable magazine and has at least one of the following characteristics: (i) a folding or telescoping stock; (ii) a pistol grip that protrudes conspicuously beneath the action of the weapon; (iii) a thumbhole stock;",
+      "citation": "N.Y. Penal Law 265.00(22)(a)",
+      "sourceURL": "https://www.nysenate.gov/legislation/laws/PEN/265.00"
+     },
+     {
+      "text": "(7) Such person possesses an assault weapon;",
+      "citation": "N.Y. Penal Law 265.02(7)",
+      "sourceURL": "https://www.nysenate.gov/legislation/laws/PEN/265.02"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -8279,6 +9172,22 @@
     "sourceTitle": "Ohio Revised Code 109.69 - Reciprocity agreements; recognition of other states' licenses",
     "sourceURL": "https://codes.ohio.gov/ohio-revised-code/section-109.69",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -8483,6 +9392,22 @@
     "sourceTitle": "Oklahoma Self-Defense Act, 21 O.S. 1290.26 (OSBI SDA Law Book)",
     "sourceURL": "https://oklahoma.gov/content/dam/ok/en/osbi/documents/self-defense-act-documents/law-books/OKLAHOMA%20SELF-DEFENSE%20ACT.pdf",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -8626,7 +9551,13 @@
      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors161.html"
     }
    ],
-   "notes": [],
+   "notes": [
+    {
+     "text": "Provides that the provisions of Ballot Measure 114 (2022) apply to firearm transfers conducted, and large-capacity magazine manufacture, importation, possession, use, purchase, sale or transfer occurring, on or after January 1, 2028.",
+     "citation": "HB 4145 (2026), Oregon Laws 2026, chapter 120, sections 1 and 2 (measure summary)",
+     "sourceURL": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4145"
+    }
+   ],
    "verifiedOn": "2026-12-03",
    "cases": [],
    "reciprocity": {
@@ -8645,6 +9576,22 @@
     "sourceTitle": "ORS Chapter 166 — Firearms",
     "sourceURL": "https://www.oregonlegislature.gov/bills_laws/ors/ors166.html",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -8841,6 +9788,22 @@
     "honoredIssuersUntil": {
      "VA": "2026-12-31"
     }
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -8884,7 +9847,34 @@
    "notes": [],
    "reciprocity": null,
    "verifiedOn": "2026-12-03",
-   "cases": []
+   "cases": [],
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) No Semi-Automatic Assault Weapon shall be manufactured, or caused to be manufactured, offered, sold, rented, loaned, possessed, used, transferred or imported. However, this prohibition shall not apply to: (1) the possession, use, and transfer in Puerto Rico, or the import from any jurisdiction of the United States, by persons holding a valid firearms license or dealer license, of assault weapons lawfully existing in any jurisdiction of the United States, pursuant to the applicable federal laws;",
+      "citation": "Puerto Rico Weapons Act of 2020 (Act 168-2019), § 2.16(a)(1), official English translation",
+      "sourceURL": "https://sutra.oslpr.org/SutraFilesGen/127929/A-168-2019.pdf"
+     },
+     {
+      "text": "(1) A semi-automatic rifle that is retro-fed by a magazine or removable receptacle which contains two (2) or more of the following features: (I) folding or telescopic stock; (ii) pistol grip that clearly overlaps the trigger action; (iii) bayonet mount; (iv) flash suppressor; or flash suppressor thread adapter; or (v) grenade launcher, excluding flare launchers.",
+      "citation": "Puerto Rico Weapons Act of 2020 (Act 168-2019), § 2.16(b)(1), official English translation",
+      "sourceURL": "https://sutra.oslpr.org/SutraFilesGen/127929/A-168-2019.pdf"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   }
   },
   {
    "id": "RI",
@@ -9046,6 +10036,59 @@
     "sourceTitle": "R.I. Gen. Laws § 11-47-8",
     "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47/11-47-8.htm",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(2) “Large capacity feeding device” means a magazine, box, drum, tube, belt, feed strip, or other ammunition feeding device which is capable of holding, or can readily be extended to hold, more than ten (10) rounds of ammunition to be fed continuously and directly therefrom into a semi-automatic firearm.",
+      "citation": "R.I. Gen. Laws § 11-47.1-2(2)",
+      "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.1/11-47.1-2.htm"
+     },
+     {
+      "text": "(a) No person, except for a federally licensed firearm dealer, shall manufacture, sell, offer to sell, transfer, purchase, possess, or have under his or her control a large capacity feeding device, except as otherwise authorized under this chapter.",
+      "citation": "R.I. Gen. Laws § 11-47.1-3(a)",
+      "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.1/11-47.1-3.htm"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "sale",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(9) “Prohibited firearm” means: (i) A semi-automatic shotgun that has a fixed magazine capacity exceeding six (6) rounds; (ii) Any shotgun with a revolving cylinder; (iii) A semi-automatic rifle with a fixed magazine capacity exceeding ten (10) rounds;",
+      "citation": "R.I. Gen. Laws § 11-47.2-1(9)(i)-(iii)",
+      "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.2/11-47.2-1.htm"
+     },
+     {
+      "text": "(iv) A semi-automatic rifle that has the ability to accept a detachable magazine, and has at least one of the following features: (A) A folding or telescoping stock; (B) A bayonet mount; (C) A grenade launcher;",
+      "citation": "R.I. Gen. Laws § 11-47.2-1(9)(iv)",
+      "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.2/11-47.2-1.htm"
+     },
+     {
+      "text": "(a) No person shall manufacture, sell, offer to sell, transfer, or purchase a prohibited firearm, except as otherwise authorized under this section. Any person convicted of violating this subsection shall be punished by imprisonment of not more than ten (10) years, or by a fine up to ten thousand dollars ($10,000), and the prohibited firearm shall be subject to forfeiture.",
+      "citation": "R.I. Gen. Laws § 11-47.2-2(a)",
+      "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.2/11-47.2-2.htm"
+     },
+     {
+      "text": "(1) A person who lawfully possesses a prohibited firearm may sell, offer to sell, or transfer their prohibited firearm to a federally licensed firearm dealer, or to an individual outside the state who may lawfully possess such weapon.",
+      "citation": "R.I. Gen. Laws § 11-47.2-2(b)(1)",
+      "sourceURL": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.2/11-47.2-2.htm"
+     },
+     {
+      "text": "SECTION 2. This act shall take effect on July 1, 2026.",
+      "citation": "2025 R.I. Pub. Laws ch. 281, § 2 (S 0359 Sub A)",
+      "sourceURL": "https://webserver.rilegislature.gov/PublicLaws/law25/law25281.htm"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -9278,9 +10321,9 @@
    ],
    "notes": [
     {
-     "text": "\"SECTION 1. This act may be cited as the 'South Carolina Constitutional Carry/Second Amendment Preservation Act of 2024'.\"",
+     "text": "SECTION 1. This act may be cited as the \"South Carolina Constitutional Carry/Second Amendment Preservation Act of 2024\".",
      "citation": "2024 Act No. 111, § 1",
-     "sourceURL": "https://www.scstatehouse.gov/code/t23c031.php"
+     "sourceURL": "https://www.scstatehouse.gov/sess125_2023-2024/bills/3594.htm"
     }
    ],
    "reciprocity": {
@@ -9315,6 +10358,22 @@
     "sourceTitle": "S.C. Code 23-31-215(N) - Reciprocity",
     "sourceURL": "https://www.scstatehouse.gov/code/t23c031.php",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -9483,6 +10542,22 @@
     "sourceTitle": "South Dakota Secretary of State — Pistol Permit FAQs",
     "sourceURL": "https://sdsos.gov/general-services/concealed-pistol-permits/cc-faqs.aspx",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -9588,6 +10663,22 @@
     "sourceTitle": "Tennessee Department of Safety — Handgun Carry Permit Reciprocity",
     "sourceURL": "https://www.tn.gov/safety/tnhp/handgun/reciprocity.html",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-17"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-17"
    }
   },
   {
@@ -9788,6 +10879,22 @@
     "sourceTitle": "Texas Government Code 411.173(b) - Nonresident license; recognition of other states' licenses",
     "sourceURL": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.411.htm",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -9984,6 +11091,22 @@
     "sourceTitle": "Utah Code 53-5a-102.2 — Carry outside a residence",
     "sourceURL": "https://le.utah.gov/xcode/Title53/Chapter5A/C53-5a-S102.2_2026050620260506.html",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -10136,7 +11259,9 @@
     "sourceURL": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.014/",
     "verifiedOn": "2026-12-01",
     "validUntil": "2027-07-01"
-   }
+   },
+   "magazines": null,
+   "assaultWeapons": null
   },
   {
    "id": "VI",
@@ -10189,7 +11314,28 @@
    "notes": [],
    "reciprocity": null,
    "verifiedOn": "2026-12-03",
-   "cases": []
+   "cases": [],
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 15,
+    "maxRoundsLongGun": 15,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(a) Except as otherwise provided in this section, it is unlawful for any person to knowingly possess, receive, purchase, sell, import, transfer, manufacture, transport, or carry a large capacity magazine in the Virgin Islands.",
+      "citation": "23 V.I.C. § 493(a), as enacted by Act No. 9113 (2026)",
+      "sourceURL": "https://billtracking.legvi.org/view-pdf/?pdf_path=RTpcaW5ldHB1Ylx3d3dyb290XEJpbGxUcmFja2luZzIwMnhCYWNrZW5kXEJpbGxUcmFja2luZ1BERlxBY3RcOTExMy5wZGY="
+     },
+     {
+      "text": "(q) “Large capacity magazine” means any magazine, belt, box, drum, tube, or similar device which can hold more than 15 rounds of ammunition.",
+      "citation": "23 V.I.C. § 451(q), as enacted by Act No. 9113 (2026)",
+      "sourceURL": "https://billtracking.legvi.org/view-pdf/?pdf_path=RTpcaW5ldHB1Ylx3d3dyb290XEJpbGxUcmFja2luZzIwMnhCYWNrZW5kXEJpbGxUcmFja2luZ1BERlxBY3RcOTExMy5wZGY="
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": null
   },
   {
    "id": "VT",
@@ -10353,6 +11499,43 @@
     "sourceTitle": "13 V.S.A. 4003 - Carrying dangerous weapons",
     "sourceURL": "https://legislature.vermont.gov/statutes/section/13/085/04003",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 15,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": "2018-04-11",
+    "basis": [
+     {
+      "text": "(a) A person shall not manufacture, possess, transfer, offer for sale, purchase, or receive or import into this State a large capacity ammunition feeding device.",
+      "citation": "13 V.S.A. 4021(a)",
+      "sourceURL": "https://legislature.vermont.gov/statutes/section/13/085/04021"
+     },
+     {
+      "text": "(e)(1) As used in this section, “large capacity ammunition feeding device” means a magazine, belt, drum, feed strip, or similar device that has a capacity of, or that can be readily restored or converted to accept: (A) more than 10 rounds of ammunition for a long gun; or (B) more than 15 rounds of ammunition for a hand gun.",
+      "citation": "13 V.S.A. 4021(e)(1)",
+      "sourceURL": "https://legislature.vermont.gov/statutes/section/13/085/04021"
+     },
+     {
+      "text": "(c)(1) The prohibition on possession of large capacity ammunition feeding devices established by subsection (a) of this section shall not apply to a large capacity ammunition feeding device lawfully possessed on or before the effective date of this section.",
+      "citation": "13 V.S.A. 4021(c)(1)",
+      "sourceURL": "https://legislature.vermont.gov/statutes/section/13/085/04021"
+     },
+     {
+      "text": "(Added 2017, No. 94 (Adj. Sess.), § 8, eff. April 11, 2018; amended 2017, No. 94 (Adj. Sess.), § 11, eff. July 1, 2019; 2021, No. 87 (Adj. Sess.), § 5, eff. July 1, 2022.)",
+      "citation": "13 V.S.A. 4021 (history)",
+      "sourceURL": "https://legislature.vermont.gov/statutes/section/13/085/04021"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -10619,6 +11802,54 @@
     "sourceTitle": "Washington AG — Concealed Weapon Reciprocity",
     "sourceURL": "https://www.atg.wa.gov/concealed-weapon-reciprocity",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "possession",
+    "maxRoundsHandgun": 10,
+    "maxRoundsLongGun": 10,
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(1) No person in this state may manufacture, import, distribute, sell, or offer for sale any large capacity magazine, except as authorized in this section.",
+      "citation": "RCW 9.41.370(1)",
+      "sourceURL": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.370"
+     },
+     {
+      "text": "(24) \"Import\" means to move, transport, or receive an item from a place outside the territorial limits of the state of Washington to a place inside the territorial limits of the state of Washington. \"Import\" does not mean situations where an individual possesses a large capacity magazine or assault weapon when departing from, and returning to, Washington state, so long as the individual is returning to Washington in possession of the same large capacity magazine or assault weapon the individual transported out of state.",
+      "citation": "RCW 9.41.010(24)",
+      "sourceURL": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.010"
+     },
+     {
+      "text": "(26) \"Large capacity magazine\" means an ammunition feeding device with the capacity to accept more than 10 rounds of ammunition,",
+      "citation": "RCW 9.41.010(26)",
+      "sourceURL": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.010"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "possession",
+    "grandfatheredBefore": null,
+    "basis": [
+     {
+      "text": "(1) No person in this state may manufacture, import, distribute, sell, or offer for sale any assault weapon, except as authorized in this section.",
+      "citation": "RCW 9.41.390(1)",
+      "sourceURL": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.390"
+     },
+     {
+      "text": "(24) \"Import\" means to move, transport, or receive an item from a place outside the territorial limits of the state of Washington to a place inside the territorial limits of the state of Washington. \"Import\" does not mean situations where an individual possesses a large capacity magazine or assault weapon when departing from, and returning to, Washington state, so long as the individual is returning to Washington in possession of the same large capacity magazine or assault weapon the individual transported out of state.",
+      "citation": "RCW 9.41.010(24)",
+      "sourceURL": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.010"
+     },
+     {
+      "text": "(iv) A semiautomatic, center fire rifle that has the capacity to accept a detachable magazine and has one or more of the following:",
+      "citation": "RCW 9.41.010(2)(a)(iv)",
+      "sourceURL": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.010"
+     }
+    ],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -10892,6 +12123,22 @@
     "sourceTitle": "Wisconsin DOJ - CCW Reciprocity",
     "sourceURL": "https://www.wisdoj.gov/Pages/PublicSafety/concealed-carry-weapon-reciprocity.aspx",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   },
   {
@@ -11026,7 +12273,23 @@
     }
    ],
    "notes": [],
-   "reciprocity": null
+   "reciprocity": null,
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   }
   },
   {
    "id": "WY",
@@ -11274,6 +12537,22 @@
     "sourceTitle": "Wyoming DCI — Concealed Firearm Permits",
     "sourceURL": "https://wyomingdci.wyo.gov/criminal-justice-information-services-cjis/concealed-firearm-permits",
     "verifiedOn": "2026-12-01"
+   },
+   "magazines": {
+    "restriction": "none",
+    "maxRoundsHandgun": null,
+    "maxRoundsLongGun": null,
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
+   },
+   "assaultWeapons": {
+    "restriction": "none",
+    "grandfatheredBefore": null,
+    "basis": [],
+    "enforcementBlocked": null,
+    "verifiedOn": "2026-12-16"
    }
   }
  ]
